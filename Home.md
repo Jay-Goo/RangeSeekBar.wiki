@@ -4,3 +4,7 @@
 
 # Welcome to the RangeSeekBar wiki!
 
+### [Attribute methods](https://github.com/Jay-Goo/RangeSeekBar/wiki/Attribute-methods)
+### [FAQ](https://github.com/Jay-Goo/RangeSeekBar/wiki/FAQ)
+### [Change Log](https://github.com/Jay-Goo/RangeSeekBar/wiki/ChangeLog)
+### [Contributors](https://github.com/Jay-Goo/RangeSeekBar/wiki/Contributors)
