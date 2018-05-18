@@ -10,6 +10,6 @@ v1.1.0 | add progressHintMode and some color attrs setter
 v1.2.0 | thumbResId support custom drawable；Property name refactoring to prevent naming conflicts；adjust rsb_progressHintMode，add onStopTrackingTouch，onStartTrackingTouch Listeners
 v1.2.1 | fix issue #23, #17. add radius of progress
 v1.2.2 | fix custom progressHintResId crash
-**v2.0.0** | **support vertical RangeSeekBar, add indicator self-adaption, add more attributes, fix some bugs**
-
+v2.0.0 | support vertical RangeSeekBar, add indicator self-adaption, add more attributes, fix some bugs
+**v2.0.1** | **fix bugs #29**
 ，
