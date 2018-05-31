@@ -11,5 +11,5 @@ v1.2.0 | thumbResId support custom drawable；Property name refactoring to preve
 v1.2.1 | fix issue #23, #17. add radius of progress
 v1.2.2 | fix custom progressHintResId crash
 v2.0.0 | support vertical RangeSeekBar, add indicator self-adaption, add more attributes, fix some bugs
-v2.0.1 | **fix issue #29**
+v2.0.1 | fix issue #29
 **v2.0.2** | **fix issue #31, #32, #9, support TypeFace**
