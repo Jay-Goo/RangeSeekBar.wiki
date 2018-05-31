@@ -1,6 +1,7 @@
 > **The value in the following example is equal to the default value**
 
 # Java Code
+> If you use java setXXX method, you should call `rangeSeekBar.invalidate()` to make it work!
 ```
         rangeSeekBar =(RangeSeekBar)findViewById(R.id.seekbar);
        
@@ -21,6 +22,7 @@
         rangeSeekBar.setTickMarkTextSize(dp(12));//tick mark text and prompt text size
         rangeSeekBar.setTickMarkTextColor(rangeSeekBar.getProgressDefaultColor());//the default value is same as progressDefaultColor
         rangeSeekBar.setTickMarkInRangeTextColor(rangeSeekBar.getProgressColor());//it just work in range && number mode now
+        rangeSeekBar.setTypeface(typeFace)// set the scale text Typeface
 
         // RangeSeekBar other methods
         rangeSeekBar.getLeftSeekBar();//get left seekbar or single seekbar
@@ -57,7 +59,7 @@
         // RangeSeekBar#SeekBar other methods
         leftSeekBar.setIndicatorTextStringFormat();
         leftSeekBar.setIndicatorTextDecimalFormat();
-
+        leftSeekBar.setTypeface(typeFace)// set the indicator text Typeface
 ```
 
 # xml code
