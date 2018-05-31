@@ -26,8 +26,19 @@ Just enjoy it !
 
 **3、How to set Value**
 
-if the `single`mode RangeSeekBar, you can use `RangeSeekBar.setValue(float value)`.
+If the `single`mode RangeSeekBar, you can use `RangeSeekBar.setValue(float value)`.
 
-if the `range`mode RangeSeekBar, you can use `RangeSeekBar.setValue(float min, float max)` 
+If the `range`mode RangeSeekBar, you can use `RangeSeekBar.setValue(float min, float max)` 
+
+**4、why setXXX method not work?**
+
+It is very resource consuming to set up attributes to redraw each time, so you need to call `rangeSeekBar.invalidate()` to make it work!
+
+**5、how to set TypeFace**
+
+If you want to set the scale text Typeface,please use `rangeSeekBar.setTypeface(typeFace)`
+
+If you want to set the indicator text Typeface,please use `rangeSeekBar.getLeftSeekBar().setTypeface(typeFace)` and
+`rangeSeekBar.getRightSeekBar().setTypeface(typeFace)`
 
 ## You can know more from the [Issues](https://github.com/Jay-Goo/RangeSeekBar/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion)   and [Demo](https://github.com/Jay-Goo/RangeSeekBar/tree/master/app/src/main/java/com/jaygoo/demo)
