@@ -45,5 +45,24 @@ If you want to set the scale text Typeface,please use `rangeSeekBar.setTypeface(
 If you want to set the indicator text Typeface,please use `rangeSeekBar.getLeftSeekBar().setTypeface(typeFace)` and
 `rangeSeekBar.getRightSeekBar().setTypeface(typeFace)`
 
+**7、how to increase hit area of thumb ?**
+
+You can use the `app:rsb_thumb_scale_ratio="1.2f"`to make the thumb easy to drag.
+
+**8、how to format indicator text?**
+
+You can use the `leftSeekBar.setIndicatorTextStringFormat();` or `leftSeekBar.setIndicatorTextDecimalFormat();` to format the indicator text.
+```
+// Indicator default text: 2.341234532
+
+seekbar2.setIndicatorTextDecimalFormat("0.00");
+// Indicator text: 2.34
+
+seekbar4.setIndicatorTextDecimalFormat("0");
+// Indicator text: 2
+
+seekbar5.setIndicatorTextStringFormat("it is %s");
+// Indicator text: it is 2.341234532
+```
 
 ## You can know more from the [Issues](https://github.com/Jay-Goo/RangeSeekBar/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion)   and [Demo](https://github.com/Jay-Goo/RangeSeekBar/tree/master/app/src/main/java/com/jaygoo/demo)
