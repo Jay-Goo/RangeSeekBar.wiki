@@ -1,6 +1,7 @@
 version | message
 -------- | ---
-**v2.0.2** | **fix issue #31, #32, #9, support TypeFace**
+**v2.0.4** | **increase hit area of thumb, support indicator radius, fix #38, optimize setOnRangeChangedListener variable name to make it easy to understand**
+v2.0.2 | fix issue #31, #32, #9, support TypeFace
 v2.0.1 | fix issue #29
 v2.0.0 | support vertical RangeSeekBar, add indicator self-adaption, add more attributes, fix some bugs
 v1.2.2 | fix custom progressHintResId crash
