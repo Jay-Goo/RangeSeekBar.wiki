@@ -7,8 +7,8 @@
        
         // RangeSeekBar attribute methods
         rangeSeekBar.setSeekBarMode(RangeSeekBar.SEEKBAR_MODE_RANGE);//SEEKBAR_MODE_SINGLE or SEEKBAR_MODE_RANGE
-        rangeSeekBar.setMinProgress(0);//set min
-        rangeSeekBar.setMaxProgress(100);//set max
+        rangeSeekBar.setRange(0, 100);//set min and max
+        rangeSeekBar.setRange(0, 100, 10);//set min 、max、minimum interval 
         rangeSeekBar.setRangeInterval(0);//set the range interval of RangeSeekBar
         rangeSeekBar.setProgressDefaultColor(0xFFD7D7D7); //the default color of the progress bar
         rangeSeekBar.setProgressColor(0xFF4BD962); //the color of seekBar in progress
@@ -93,6 +93,8 @@
         app:rsb_indicator_padding_bottom="0dp"
         app:rsb_indicator_margin="2dp"
         app:rsb_indicator_arrow_size="6dp"
+        app:rsb_indicator_radius="4dp"
+        app:rsb_thumb_scale_ratio="1.2"
         app:rsb_thumb_size="26dp"
         app:rsb_thumb_drawable="@drawable/rsb_default_thumb"
         app:rsb_thumb_inactivated_drawable=""
