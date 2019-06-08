@@ -1,6 +1,6 @@
 version | message
 -------- | ---
-**v3.0.0<br>(Coming soon)** | **Support the gravity of RangeSeekBar**<br> **Support the layout gravity of tick mark**<br> **VerticalRangeSeekBar supports to change the text direction of indicator and tick mark**<br>**Support rectangle thumb**<br>**Support the step mode auto Automatic bonding**<br> **Support to draw the scale line on the progress**<br> **Support to click the SeekBar to change the progress**<br>**Support to get the SeekBar's progress**<br>**Exposes many methods to support customization**<br>**fix bugs and refactor the code to make it easy to use**<br>
+**v3.0.0<br>(Coming soon)** | **Support the gravity of RangeSeekBar.**<br> **Support the layout gravity of tick mark.**<br> **VerticalRangeSeekBar supports to change the text direction of indicator and tick mark.**<br>**Support rectangle thumb.**<br>**Support the step mode auto Automatic bonding.**<br> **Support to draw the scale line on the progress.**<br> **Support to click the SeekBar to change the progress.**<br>**Support to get the SeekBar's progress.**<br>**Exposes many methods to support customization.**<br>**Fix bugs and refactor the code to make it easy to use.**<br>
 **v2.0.4** | increase hit area of thumb, support indicator radius, fix #38, optimize setOnRangeChangedListener variable name to make it easy to understand
 v2.0.2 | fix issue #31, #32, #9, support TypeFace
 v2.0.1 | fix issue #29
