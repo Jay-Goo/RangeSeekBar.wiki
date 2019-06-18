@@ -12,7 +12,7 @@ Options: `showWhenTouch`|`alwaysHide`| `alwaysShowAfterTouch`| `alwaysShow`
 ------
 
 ### Height and Width 设置指示器宽高 
-The indicator‘s height and width also supports `match_parent` and `wrap_content`.
+The indicator‘s height and width also supports `wrap_content`.
 
 ```
 //xml
@@ -20,7 +20,28 @@ app:rsb_indicator_width="40dp"
 app:rsb_indicator_height="40dp"
 ```
 ------
+### Format Text 格式化文字 
+- `setIndicatorTextDecimalFormat(String format)` Format decimal places. 格式化小数位数
+- `setIndicatorTextStringFormat(String format)` Format string text. 格式化字符串
 
+> Examples 示例
+
+> Example-1: 
+>
+> rangeSeekBar.setIndicatorTextDecimalFormat("0");
+>
+> `original text`: "7.69"  `formated`: "7"
+
+
+> Example-2: 
+>
+> rangeSeekBar.getLeftSeekBar().setIndicatorTextDecimalFormat("0.0");
+>
+> rangeSeekBar.getLeftSeekBar().setIndicatorTextStringFormat("%s%%");
+>
+> `original text`: "7.69"  `formated`: "7.6%"
+
+------
 ### Margin 设置指示器间距
 The indicator‘s margin is between the thumb and the indicator.
 
