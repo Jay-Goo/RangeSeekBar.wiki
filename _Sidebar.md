@@ -12,3 +12,9 @@
 [Vertical(垂直进度条)](https://github.com/Jay-Goo/RangeSeekBar/wiki/VerticalApi)
 
 [Custom(自定义)](https://github.com/Jay-Goo/RangeSeekBar/wiki/CustomApi)
+
+[FAQ(常见问题)](https://github.com/Jay-Goo/RangeSeekBar/wiki/FAQ)
+
+[ChangeLog(更新日志)](https://github.com/Jay-Goo/RangeSeekBar/wiki/ChangeLog)
+
+[Contributors(贡献者)](https://github.com/Jay-Goo/RangeSeekBar/wiki/Contributors)
