@@ -25,7 +25,7 @@ set the step div view's width.
 rangeSeekBar.setStepsWidth(10f);
 
 //xml
-app:rsb_step_width="10"
+app:rsb_step_width="10dp"
 
 ```
 
@@ -38,7 +38,7 @@ set the step div view's height.
 rangeSeekBar.setStepsHeight(10f);
 
 //xml
-app:rsb_step_height="10"
+app:rsb_step_height="10dp"
 
 ```
 
@@ -51,7 +51,7 @@ set the step div view's radius.
 rangeSeekBar.setStepsRadius(10f);
 
 //xml
-app:rsb_step_radius="10"
+app:rsb_step_radius="10dp"
 
 ```
 
@@ -64,7 +64,7 @@ set the step div view's color.
 rangeSeekBar.setStepsColor(Color.WHITE);
 
 //xml
-app:rsb_step_color="10"
+app:rsb_step_color="@color/xxx"
 
 ```
 ------
