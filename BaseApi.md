@@ -39,9 +39,7 @@ app:rsb_min_interval="30"
 
 ------
 ### setGravity(设置内部对齐方式)
-- Gravity.TOP
-- Gravity.CENTER
-- Gravity.BOTTOM
+Gravity.TOP | Gravity.CENTER | Gravity.BOTTOM
 
 ```
 //java
