@@ -11,6 +11,11 @@ VerticalRangeSeekBar is actually a rotation of RangeSeekBar, and the relative po
             app:rsb_mode="single" />
 ```
 
+# Preview 
+<div>
+<img src="https://github.com/Jay-Goo/RangeSeekBar/blob/master/Gif/screen4.gif" height="600px" >
+</div>
+
 # Orientation
 
 ### Orientation 方向
