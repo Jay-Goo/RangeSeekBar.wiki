@@ -36,8 +36,8 @@ app:rsb_max="100"
 app:rsb_min_interval="30"
 
 ```
-
 ------
+
 ### setGravity(设置内部对齐方式)
 Gravity.TOP | Gravity.CENTER | Gravity.BOTTOM
 
@@ -48,6 +48,15 @@ rangeSeekBar.setGravity = RangeSeekBar.Gravity.CENTER;
 //xml
 app:rsb_gravity="center"
 
+```
+
+------
+### setTypeface(Typeface typeFace)(设置字体)
+set custom fonts
+
+```
+//java
+rangeSeekBar.setTypeface()
 ```
 
 ------
