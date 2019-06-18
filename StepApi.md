@@ -1,4 +1,10 @@
 # StepApi(分步RangeSeekBar API)
+
+# Preview 
+<div>
+<img src="https://github.com/Jay-Goo/RangeSeekBar/blob/master/Gif/screen3.gif" height="500px" >
+</div>
+
 ### setSteps 设置步数 
 When steps > 1, it is will be step-by-step mode. 当步数大于1时会自动变为分步模式
 
