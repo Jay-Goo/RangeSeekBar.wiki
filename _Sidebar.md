@@ -1,8 +1,11 @@
-BaseApi(基础用法)
+[BaseApi(基础用法)](https://github.com/Jay-Goo/RangeSeekBar/wiki/BaseApi)
 
-### StyleApi(样式Api)
-Indicator(提示框)
-Thumb(按钮)
-Tick Mark(刻度)
+[Style(样式Api)](https://github.com/Jay-Goo/RangeSeekBar/wiki/BaseApi)
 
-# Step-By-Step(分步进度条)
+* [Indicator(提示框)](https://github.com/Jay-Goo/RangeSeekBar/wiki/BaseApi)
+* [Thumb(按钮)](https://github.com/Jay-Goo/RangeSeekBar/wiki/BaseApi)
+* [Tick Mark(刻度)](https://github.com/Jay-Goo/RangeSeekBar/wiki/BaseApi)
+
+[Step-By-Step(分步进度条)](https://github.com/Jay-Goo/RangeSeekBar/wiki/BaseApi)
+
+[Vertical(垂直进度条)](https://github.com/Jay-Goo/RangeSeekBar/wiki/BaseApi)
