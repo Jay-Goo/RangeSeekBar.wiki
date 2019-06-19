@@ -1,3 +1,4 @@
+[Home(首页)](https://github.com/Jay-Goo/RangeSeekBar/wiki)
 [BaseApi(基础用法)](https://github.com/Jay-Goo/RangeSeekBar/wiki/BaseApi)
 
 [Style(样式用法)](https://github.com/Jay-Goo/RangeSeekBar/wiki/StyleApi)
