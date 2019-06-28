@@ -3,6 +3,12 @@
 </div>
 
 # Welcome to the RangeSeekBar wiki!
+
+# OverView
+<div style="text-align: center;">
+<img src="https://github.com/Jay-Goo/RangeSeekBar/blob/master/Gif/RangeSeekBarIntroduction.png" style="margin: 0 auto;" />
+</div>
+
 ## Contact Me (联系我)
 
 - Email： 1015121748@qq.com
