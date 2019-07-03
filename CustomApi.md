@@ -3,7 +3,7 @@
 RangeSeekBar exposes almost all attributes and methods,so it supports free customization.
 The [VerticalRangeSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalRangeSeekBar.java) and [VerticalSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalSeekBar.java) are good examples of customization.
 
-SeekBar几乎暴露出所有属性和方法，因此它支持自由定制。 [VerticalRangeSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalRangeSeekBar.java) 和 [VerticalSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalSeekBar.java)是很好的自由定制的例子。
+RangeSeekBar几乎暴露出所有属性和方法，因此它支持自由定制。 [VerticalRangeSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalRangeSeekBar.java) 和 [VerticalSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalSeekBar.java)是很好的自由定制的例子。
 
 # Main Methods(主要的方法)
 
@@ -14,7 +14,7 @@ SeekBar几乎暴露出所有属性和方法，因此它支持自由定制。 [Ve
 - `onDrawSteps(Canvas canvas, Paint paint)` Draw the steps views. 绘制分步的View 
 - `onDrawSeekBar(Canvas canvas)` Draw the left and right SeekBar. 绘制左右SeekBar 
 
-## RangeSeekBar
+## SeekBar
 
 - `onDrawThumb(Canvas canvas)` draw the thumb button. 绘制按钮 
 - `onDrawIndicator(Canvas canvas, Paint paint, String text2Draw)` Draw the indicator. 绘制指示器相关
