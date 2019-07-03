@@ -3,7 +3,7 @@
 RangeSeekBar exposes almost all attributes and methods,so it supports free customization.
 The [VerticalRangeSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalRangeSeekBar.java) and [VerticalSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalSeekBar.java) are good examples of customization.
 
-RangeSeekBar几乎暴露出所有属性和方法，因此它支持自由定制。 [VerticalRangeSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalRangeSeekBar.java) 和 [VerticalSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalSeekBar.java)是很好的自由定制的例子。
+SeekBar几乎暴露出所有属性和方法，因此它支持自由定制。 [VerticalRangeSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalRangeSeekBar.java) 和 [VerticalSeekBar](https://github.com/Jay-Goo/RangeSeekBar/blob/master/RangeSeekBar/src/main/java/com/jaygoo/widget/VerticalSeekBar.java)是很好的自由定制的例子。
 
 # Main Methods(主要的方法)
 
